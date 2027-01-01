@@ -1,0 +1,13 @@
+[1mdiff --git a/LocalRepo/index.html b/LocalRepo/index.html[m
+[1mindex 486c0fe..cbf44c3 100644[m
+[1m--- a/LocalRepo/index.html[m
+[1m+++ b/LocalRepo/index.html[m
+[36m@@ -1,2 +1,6 @@[m
+ <p>this is a new repo </p>[m
+[31m-<p>this is a new feature (button)</p>[m
+\ No newline at end of file[m
+[32m+[m[32m<<<<<<< HEAD[m
+[32m+[m[32m<p>this is a new feature (button)</p>[m
+[32m+[m[32m=======[m
+[32m+[m[32m<p>this is a new feature</p>[m
+[32m+[m[32m>>>>>>> e1bf89d651806dfe70df07b1092f6e6cc076a2f3[m
